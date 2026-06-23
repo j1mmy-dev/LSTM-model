@@ -1,0 +1,8 @@
+2026-05-29 22:58:34,339 - tensorflow - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-05-29 23:00:08,217 - pyswarms.discrete.binary - INFO - Optimize for 5 iters with {'c1': 0.5, 'c2': 0.5, 'w': 0.9, 'k': 5, 'p': 2}
+2026-05-29 23:01:01,621 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.1570000584391399, best pos: [1 1 0 1 1 0 0 0 0 0 1 1 1 0 1 0 0 0 1 1 1 1 1 1 1 1 1 0 1 1 1 1 0 1 1 0 1
+ 1 0 0 1 1]
+2026-06-15 10:36:35,059 - tensorflow - WARNING - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-06-15 10:37:13,233 - pyswarms.discrete.binary - INFO - Optimize for 5 iters with {'c1': 0.5, 'c2': 0.5, 'w': 0.9, 'k': 5, 'p': 2}
+2026-06-15 10:37:42,393 - pyswarms.discrete.binary - INFO - Optimization finished | best cost: 0.156481341368363, best pos: [0 0 0 1 0 0 1 1 1 1 1 1 1 1 0 1 1 1 0 1 0 0 1 0 0 1 0 1 1 0 1 0 0 1 1 1 1
+ 0 1 1 0 1]

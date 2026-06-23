@@ -1,0 +1,45 @@
+{
+    "Baseline_LSTM": {
+        "Accuracy": 0.931619869589187,
+        "Precision": 0.918455381736916,
+        "Recall": 0.9871798452643633,
+        "F1 Score": 0.9515783805613516,
+        "False Positive Rate": 0.18678571428571428
+    },
+    "PSO_Optimized_LSTM": {
+        "Accuracy": 0.9316008592665818,
+        "Precision": 0.9182576170809631,
+        "Recall": 0.987403290227076,
+        "F1 Score": 0.9515760006460122,
+        "False Positive Rate": 0.18732142857142858
+    },
+    "Selected_Features": [
+        "state",
+        "sbytes",
+        "dbytes",
+        "rate",
+        "sttl",
+        "dttl",
+        "sload",
+        "dload",
+        "sloss",
+        "sinpkt",
+        "dinpkt",
+        "sjit",
+        "swin",
+        "dwin",
+        "ackdat",
+        "dmean",
+        "trans_depth",
+        "ct_srv_src",
+        "ct_src_dport_ltm",
+        "ct_dst_sport_ltm",
+        "ct_dst_src_ltm",
+        "is_ftp_login",
+        "ct_flw_http_mthd",
+        "ct_src_ltm",
+        "is_sm_ips_ports"
+    ],
+    "Number_of_Original_Features": 42,
+    "Number_of_Selected_Features": 25
+}
